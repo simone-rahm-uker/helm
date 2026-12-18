@@ -1,5 +1,164 @@
 # Changelog
 
+## [1.0.0](https://github.com/simone-rahm-uker/helm/compare/flame-node-1.7.0...flame-node-1.0.0) (2026-12-18)
+
+
+### ⚠ BREAKING CHANGES
+
+* **flame-node:** working node seaweedfs and updated values_min
+* **flame-node:** working node seaweedfs and updated values_min
+* harden flame-node chart security
+* allow passing proxy info as secret in flame-node
+
+### Features
+
+* add HUB_LOGGING environment variable ([95d8309](https://github.com/simone-rahm-uker/helm/commit/95d8309bfc0910fa305576f0e6f750f0310fc49c))
+* allow passing proxy info as secret in flame-node ([cb9629a](https://github.com/simone-rahm-uker/helm/commit/cb9629a5010a841b3331dee6cfc9bf32a9b91398))
+* **ci:** add Chart CI workflow and required values for rendering ([#241](https://github.com/simone-rahm-uker/helm/issues/241)) ([f3dba68](https://github.com/simone-rahm-uker/helm/commit/f3dba68c7b5069e6586b873ec4269fc506a7049f))
+* **ci:** add Chart CI workflow and required values for rendering ([#241](https://github.com/simone-rahm-uker/helm/issues/241)) ([d956365](https://github.com/simone-rahm-uker/helm/commit/d956365ea4ca1f8a1d876fdb02f1684b8faef7c8))
+* external gateway option ([#129](https://github.com/simone-rahm-uker/helm/issues/129)) ([c6ae564](https://github.com/simone-rahm-uker/helm/commit/c6ae5647fc3942238e22ab47771d628a18eb972b))
+* **falme-node:** bump PO image version ([a9a1fd9](https://github.com/simone-rahm-uker/helm/commit/a9a1fd963c8211ee21e0fa997e02aacb38225bff))
+* **flame-node:** allow storage service to use other s3 instances ([55cadac](https://github.com/simone-rahm-uker/helm/commit/55cadacf9456727af6c3d43c15f563f6de96e6f0))
+* **flame-node:** allow storage service to use other s3 instances ([badcb73](https://github.com/simone-rahm-uker/helm/commit/badcb7341ea04e652bbbf6a978d6bba9dfac5cc5))
+* **flame-node:** bump HA image version ([fb446e4](https://github.com/simone-rahm-uker/helm/commit/fb446e48860ae726dbf28273d34eda6a6260872d))
+* **flame-node:** bump node-storage-service to 1.5.0 ([5854b59](https://github.com/simone-rahm-uker/helm/commit/5854b5953b7764f800dbf3abd93bb789a4fd9f3a))
+* **flame-node:** global image registry setting ([1b57617](https://github.com/simone-rahm-uker/helm/commit/1b57617a351de46b0bd0d164be9f45d12112a3db))
+* **flame-node:** global image registry setting ([a560e3b](https://github.com/simone-rahm-uker/helm/commit/a560e3bef168f525bf106a9f55c5a920492e9378))
+* **flame-node:** remove the bundled Keycloak ([#217](https://github.com/simone-rahm-uker/helm/issues/217)) ([7ce673c](https://github.com/simone-rahm-uker/helm/commit/7ce673c88b524c47d70cf1591514f23cddc31811))
+* **flame-node:** replace the Java message broker by server-messenger ([5c606c0](https://github.com/simone-rahm-uker/helm/commit/5c606c0d1751314430581aa91844a18ec4a04988))
+* **flame-node:** replace the Java message broker by server-messenger ([541fb04](https://github.com/simone-rahm-uker/helm/commit/541fb041e9a01bc6f926c0fd16e647265ac9b037))
+* **flame-node:** route analysis auth through the global Authup instance ([fa7eaa8](https://github.com/simone-rahm-uker/helm/commit/fa7eaa87251553f08197a3de8820ff16ff2fd1b1))
+* **flame-node:** route analysis auth through the global Authup instance ([fa7eaa8](https://github.com/simone-rahm-uker/helm/commit/fa7eaa87251553f08197a3de8820ff16ff2fd1b1))
+* **flame-node:** route analysis auth through the global Authup instance ([765f7a9](https://github.com/simone-rahm-uker/helm/commit/765f7a902406f79952dd0c84bb3985902e3fa496))
+* **flame-node:** route analysis auth through the global Authup instance ([765f7a9](https://github.com/simone-rahm-uker/helm/commit/765f7a902406f79952dd0c84bb3985902e3fa496))
+* **flame-node:** v1 of seaweedfs ([1feaa67](https://github.com/simone-rahm-uker/helm/commit/1feaa671c144d54489005723e6bb4d765b7cf711))
+* **flame-node:** v1 of seaweedfs ([ded1f20](https://github.com/simone-rahm-uker/helm/commit/ded1f20338c0e709c896fa140c53e4bf485e860e))
+* **flame-node:** working node seaweedfs and updated values_min ([3fb3cad](https://github.com/simone-rahm-uker/helm/commit/3fb3cad6658f6b32ab5e2d77cbd01e3e4870ea31))
+* **flame-node:** working node seaweedfs and updated values_min ([386d5c8](https://github.com/simone-rahm-uker/helm/commit/386d5c87d123452a7a89b6ec1d41f66158f9ab8c))
+* harden flame-node chart security ([e4fa99f](https://github.com/simone-rahm-uker/helm/commit/e4fa99fa6c0db36afc5016602874d4d6c3a825f4))
+* hub 0.24.2, node storage service 1.5.0 and authup admin console ([543fc56](https://github.com/simone-rahm-uker/helm/commit/543fc5665cd5cd8fe8ebd4322f933bf4373c74f9))
+* **hub:** bump hub to v0.21.3 ([006208c](https://github.com/simone-rahm-uker/helm/commit/006208c4771b14822778546610cbcd595bfa778f))
+* integrate Harbor ([#86](https://github.com/simone-rahm-uker/helm/issues/86)) ([dd1ac29](https://github.com/simone-rahm-uker/helm/commit/dd1ac2939e91dd0e80209a9fd854b97c1c6978d8))
+* **kong:** add custom minio-gateway plugin configuration ([206fd2f](https://github.com/simone-rahm-uker/helm/commit/206fd2f798389276f16bca6c2b1aa3af1af64bb2))
+* **kong:** use self-managed postgres instance rather than sub-chart ([935d11c](https://github.com/simone-rahm-uker/helm/commit/935d11c2f1f49fc865f5841e616321de32f6cdcf))
+* **mb:** add node message broker service port for health checks ([30db93a](https://github.com/simone-rahm-uker/helm/commit/30db93abec10bf90542f01620b14a845c947e0d2))
+* mege develop in master ([8bf6d63](https://github.com/simone-rahm-uker/helm/commit/8bf6d634933407d76bb3d8f68c8223f248510735))
+* mege develop in master ([8bf6d63](https://github.com/simone-rahm-uker/helm/commit/8bf6d634933407d76bb3d8f68c8223f248510735))
+* **node:** add conditional httproute for seaweedfs ([e6adcd9](https://github.com/simone-rahm-uker/helm/commit/e6adcd966623b287770374984e971f9a00e968be))
+* **node:** add conditional httproute for seaweedfs ([e165f97](https://github.com/simone-rahm-uker/helm/commit/e165f978669d1c023353ecf3f41b28005e1c4680))
+* **node:** add default roles to keycloak and update HA ([ce24387](https://github.com/simone-rahm-uker/helm/commit/ce243879ec87dd293e1dbc951e9d0dab48e2c357))
+* **node:** add env vars for PO deploy for net stats ([793e119](https://github.com/simone-rahm-uker/helm/commit/793e11998cd4b1787d9ff031421c2abf2b1cc7df))
+* **node:** add gateway api support to victorialogs ([7548a2e](https://github.com/simone-rahm-uker/helm/commit/7548a2e3a4b2bdfabc1e26852615b82fc9842bee))
+* **node:** add keycloak secret sync job with rbac ([38778fa](https://github.com/simone-rahm-uker/helm/commit/38778fa768a120721c22c641e2f3cc0dd46c1ac5))
+* **node:** add postgres env vars to hub adapter deployment ([cdadf58](https://github.com/simone-rahm-uker/helm/commit/cdadf586fc69809e9dee60db21e5b3e0f3e95327))
+* **node:** add statusLoopInterval to podOrc values ([66fc9a1](https://github.com/simone-rahm-uker/helm/commit/66fc9a1d973f7bbb5a034cbd3b00e597a867d7ba))
+* **node:** add victoria logs to Chart.yaml and values.yaml ([0d18328](https://github.com/simone-rahm-uker/helm/commit/0d1832810d971ec98e85e86ffaf2ec6e425e38c8))
+* **node:** allow user to set custom nuxt auth secret for node ui ([22a4b9c](https://github.com/simone-rahm-uker/helm/commit/22a4b9c8a4bf492ec41375ee8fb551d3daa01bef))
+* **node:** auto re-create pods on secret change ([efa57f9](https://github.com/simone-rahm-uker/helm/commit/efa57f9a5c3640f299ae21ec0b0430e0a8c02ed9))
+* **node:** auto re-create pods on secret change ([865bd11](https://github.com/simone-rahm-uker/helm/commit/865bd1172fe34d41086d00d815b45e50b896bb88))
+* **node:** bump node pod orchestartor to v1.1.0 ([b027bf1](https://github.com/simone-rahm-uker/helm/commit/b027bf1c1ef907b33e1c6cde32e350224b8972db))
+* **node:** bump node services to latest version ([#212](https://github.com/simone-rahm-uker/helm/issues/212)) ([34e8767](https://github.com/simone-rahm-uker/helm/commit/34e8767e031ab000a4c68d6cd3abbba0dd8af0d8))
+* **node:** bump pod orchestrator to v1.2.0 ([04da772](https://github.com/simone-rahm-uker/helm/commit/04da7729e5ff76831b4ffa0f4d2823d3c7df0f88))
+* **node:** Gateway API exposure parity with Ingress ([#200](https://github.com/simone-rahm-uker/helm/issues/200)) ([70b33d1](https://github.com/simone-rahm-uker/helm/commit/70b33d1095b0d077bfad24f8282e6080736c2521))
+* **node:** Gateway API exposure parity with Ingress ([#200](https://github.com/simone-rahm-uker/helm/issues/200)) ([1e416f8](https://github.com/simone-rahm-uker/helm/commit/1e416f841fdb8b6701dd233c38ccfc9f923a922b))
+* **node:** log level parsing in victorialogs ([1473dd7](https://github.com/simone-rahm-uker/helm/commit/1473dd719de2d92b517d2f525ff145e08aa8b48c))
+* **node:** make nuxt auth secret persist between upgrades ([23d550d](https://github.com/simone-rahm-uker/helm/commit/23d550d651d87048188dbad762cb1dbdc8b859a4))
+* **node:** victorialogs.expose.enabled for Ingress and Gateway API ([a378637](https://github.com/simone-rahm-uker/helm/commit/a378637f4f5f3f660fcf32aa17ef3e4c86f98cd0))
+* **node:** victorialogs.expose.enabled for Ingress and Gateway API ([6b87071](https://github.com/simone-rahm-uker/helm/commit/6b87071e0393da55877b552011740e74b46c4d57))
+* **node:** working gateway templates ([2c36c34](https://github.com/simone-rahm-uker/helm/commit/2c36c34798aaf14708457357cbff749ab2329b9a))
+* version bump to v1.2.0 ([4d753a4](https://github.com/simone-rahm-uker/helm/commit/4d753a465d30c1c408745629e29416df1cf6b3c3))
+
+
+### Bug Fixes
+
+* annoying punkt ([fa44f34](https://github.com/simone-rahm-uker/helm/commit/fa44f343f119ee2790f815195013796c78bb6be6))
+* annoying punkt ([e38c441](https://github.com/simone-rahm-uker/helm/commit/e38c441ddefc0390ea5eed35c67566028c299fcb))
+* **certs:** make certs configmap mount conditional ([17786ef](https://github.com/simone-rahm-uker/helm/commit/17786efa8fdb54726462fad09d6f6f4e49e309d0))
+* correct typo in enableHubLogging description for clarity ([4f931d3](https://github.com/simone-rahm-uker/helm/commit/4f931d398783443db4011a680d6f0046d5e19fb2))
+* **flame-node:** add the library/ prefix only to Docker Hub images when mirroring ([0d487cd](https://github.com/simone-rahm-uker/helm/commit/0d487cdddd4c08442701468dfef627f538291ec0))
+* **flame-node:** add the library/ prefix only to Docker Hub images when mirroring ([3b1eff9](https://github.com/simone-rahm-uker/helm/commit/3b1eff99b318950705acd57bd6ae70108597374a))
+* **flame-node:** allow keycloak to start when expose type is none ([e5af584](https://github.com/simone-rahm-uker/helm/commit/e5af5840959aaa64ea8c147891dcccd2af89535f))
+* **flame-node:** bump message broker to 0.1.1 ([5857569](https://github.com/simone-rahm-uker/helm/commit/58575696d0bd7759a6ca5066c6b8b1b377005f57))
+* **flame-node:** bump message broker to 0.1.1 ([5796c16](https://github.com/simone-rahm-uker/helm/commit/5796c164e306d5d2c9eb40659b319c45f80fc407))
+* **flame-node:** bump UI and HA versions ([e81b9c8](https://github.com/simone-rahm-uker/helm/commit/e81b9c852f9678673901135a1bdd2a830f5dbe09))
+* **flame-node:** disable seaweedfs CR ([1de5f2f](https://github.com/simone-rahm-uker/helm/commit/1de5f2fcfd256b99fd0e3c86b47ba39a87c014c2))
+* **flame-node:** disable seaweedfs CR ([720a7c7](https://github.com/simone-rahm-uker/helm/commit/720a7c73b486bf8458665cd645be9f1bb15a6cdc))
+* **flame-node:** enable manually setting KC service secrets ([ea79496](https://github.com/simone-rahm-uker/helm/commit/ea7949607bf9b986c31e7a465c1637488ddc9088))
+* **flame-node:** guard against linking to vl when expose type is none ([950a361](https://github.com/simone-rahm-uker/helm/commit/950a36127bf1b164da32e06154304e7f93256c42))
+* **flame-node:** harden security contexts with numerical non-root users for third party images ([72456d7](https://github.com/simone-rahm-uker/helm/commit/72456d7872c2b081c506b360f50802bcce9ad50f))
+* **flame-node:** have storage service create own s3 bucket ([44dbd36](https://github.com/simone-rahm-uker/helm/commit/44dbd3641f9fccbde4b72b680dabb0aebb52eee6))
+* **flame-node:** helper functions apply https when tls provided ([fedb6c5](https://github.com/simone-rahm-uker/helm/commit/fedb6c55f80bcd89a0e69a5040888fbd1f8fcf17))
+* **flame-node:** keep the SeaweedFS data PVCs on uninstall ([cdece58](https://github.com/simone-rahm-uker/helm/commit/cdece583566389499fc50d3cce420fe2bc32ad09))
+* **flame-node:** let upgrades from the Java message broker succeed ([e4b4653](https://github.com/simone-rahm-uker/helm/commit/e4b46537170e65442c907398cb4448f904fb6692))
+* **flame-node:** let upgrades from the Java message broker succeed ([4bc852f](https://github.com/simone-rahm-uker/helm/commit/4bc852fa6222e836972822bf59d81c81e21f5ab8))
+* **flame-node:** move secret separators within if blocks ([d0b4f24](https://github.com/simone-rahm-uker/helm/commit/d0b4f2408b205eb606d5bfd5180c0d6ec15c3634))
+* **flame-node:** set seaweed admin credentials in values ([9505cae](https://github.com/simone-rahm-uker/helm/commit/9505cae37ba039752b851e69faa27cb5c5bb458c))
+* **flame-node:** set seaweed admin credentials in values ([e7df924](https://github.com/simone-rahm-uker/helm/commit/e7df9242315927f8247f8a16aee98411ad85e34d))
+* **flame-node:** verify analysis tokens against Authup's global JWKS ([e215c2f](https://github.com/simone-rahm-uker/helm/commit/e215c2f32cef7c7304d7c88e1945d482e0e6df5a))
+* **flame-node:** verify analysis tokens against Authup's global JWKS ([299be08](https://github.com/simone-rahm-uker/helm/commit/299be087b726e53e98638b39e78692ff1c407546))
+* **flame-node:** verify hub adapter tokens against Authup's global JWKS ([163f3ff](https://github.com/simone-rahm-uker/helm/commit/163f3ffe09fe3f0a31607e439a4b753c581001c5))
+* **ha:** set default idp endpoint to use k8s URI ([e35d57b](https://github.com/simone-rahm-uker/helm/commit/e35d57b74da7274f8cf3851fb6bc55c5d9d38405))
+* **mb:** bump message broker image ([83529e6](https://github.com/simone-rahm-uker/helm/commit/83529e6eb55911c6b0b25d415b70e58a1e95af7a))
+* **node:** add default empty string to robotSecret so b64enc works ([cd51b71](https://github.com/simone-rahm-uker/helm/commit/cd51b71f896156e424c25954df488b9d461b8af2))
+* **node:** add hostname for local keycloak ([371aeca](https://github.com/simone-rahm-uker/helm/commit/371aecae3d22a4616d17c065d6fd2eada0a69fc9))
+* **node:** add postgres port value to keep PO happy ([5a7cb4d](https://github.com/simone-rahm-uker/helm/commit/5a7cb4dcfbd69affd8028ddef676a848d5290600))
+* **node:** add support for gateway TLS termination ([11105ed](https://github.com/simone-rahm-uker/helm/commit/11105ed23c0719ae6ae79c89fbd7e45762f3a106))
+* **node:** allow the pod orchestrator to watch pods ([7a959b3](https://github.com/simone-rahm-uker/helm/commit/7a959b33026828f6d9167516343fb7764ac56cc4))
+* **node:** avoid conflicting seaweed SAs ([c774be8](https://github.com/simone-rahm-uker/helm/commit/c774be800390d4e2a01a9f1ed4103c9c4121ca6c))
+* **node:** avoid conflicting seaweed SAs ([98d14d4](https://github.com/simone-rahm-uker/helm/commit/98d14d4983d6a5c086b53d7f29dcd574513f1b6a))
+* **node:** bump node-storage-service to v1.3.0 ([b787759](https://github.com/simone-rahm-uker/helm/commit/b7877596e49780cffa7bc0fb042ec6a73b68c4b1))
+* **node:** bump pod orchestrator to v1.5.2 ([848411c](https://github.com/simone-rahm-uker/helm/commit/848411c3dec916d150f1d52f9cb462d1d1a2e9c6))
+* **node:** bump storage service to v1.1.1 ([6038dfb](https://github.com/simone-rahm-uker/helm/commit/6038dfb76fcd0bc962cfdaa59d90196fea37e851))
+* **node:** improve hostname parsing in edge cases ([6240a92](https://github.com/simone-rahm-uker/helm/commit/6240a925bee9a46a94436df95ef4fd702e339041))
+* **node:** increase buffer size for JWT in UI ([1040aa2](https://github.com/simone-rahm-uker/helm/commit/1040aa2113a7d705448d33d89bd921d8f6ac6c6a))
+* **node:** kong init migrations wait for postgres ([41971b9](https://github.com/simone-rahm-uker/helm/commit/41971b99db2c812accb9facb698c40f250c7b4c8))
+* **node:** kong init migrations wait for postgres ([2dd64de](https://github.com/simone-rahm-uker/helm/commit/2dd64dec2f794da88c0a8367cbac920dfb37cba9))
+* **node:** make use of keycloak http relativePath in URL generation ([8ba9abd](https://github.com/simone-rahm-uker/helm/commit/8ba9abd15a488562716800c6c617a7b5b3c53111))
+* **node:** modify kc settings for upstream TLS termination ([22d77f8](https://github.com/simone-rahm-uker/helm/commit/22d77f898b44a14d8fa7a8eae54514e194df4696))
+* **node:** remove "offline" value and fix sign in when ingress disabled ([64feebd](https://github.com/simone-rahm-uker/helm/commit/64feebde5e613109d9d3f8900b68b9f738da32a5))
+* **node:** remove optional keycloak disable ([b18a139](https://github.com/simone-rahm-uker/helm/commit/b18a1395e82a31d5d5b0cd8a6fda29755fbe88ca))
+* **node:** update victorialogs alias names ([8beca80](https://github.com/simone-rahm-uker/helm/commit/8beca80956670af3d0d2fc9313d1ff321eb7d9b8))
+* **node:** use standard value naming schema ([f745ba8](https://github.com/simone-rahm-uker/helm/commit/f745ba8e154ca22c04037ee664fcbb916a121942))
+* **po:** update to patched nginx image ([2515b7b](https://github.com/simone-rahm-uker/helm/commit/2515b7b190b75219dcd1153d3b75d849856af82c))
+* **security:** add missing non root security contexts to node components ([d59b5af](https://github.com/simone-rahm-uker/helm/commit/d59b5afa6e6cd60d74a91e90e055d63e68f689f7))
+* **security:** add missing security contexts and seccompProfiles to node components ([45ed80d](https://github.com/simone-rahm-uker/helm/commit/45ed80d1cc8a6f2d99b4b6a6140e71f99c441516))
+* typos and add labels to po resources ([4d6ee9d](https://github.com/simone-rahm-uker/helm/commit/4d6ee9d55b2cabfcdf3cc4a4a39c73e8f4ab01b7))
+* update hub authentication variables to use client ID and secret ([c7da749](https://github.com/simone-rahm-uker/helm/commit/c7da7499df4bf63cccb02ad128a2ea931d10e832))
+* update HUB_LOGGING and STATUS_LOOP_INTERVAL values to ensure correct type handling ([f2d1737](https://github.com/simone-rahm-uker/helm/commit/f2d17374baae6bba978be9015415c98198fe6bfc))
+* update mongodb pvc size ([ad354a4](https://github.com/simone-rahm-uker/helm/commit/ad354a42c916d2da9b60c77f619fedb3c186fb2c))
+* update mongodb pvc size ([cdf93bc](https://github.com/simone-rahm-uker/helm/commit/cdf93bc0fcfe9ee7e0153cc687f4cadc233f23f0))
+* **values:** add robot user and secret fields for hub authentication ([4612449](https://github.com/simone-rahm-uker/helm/commit/4612449440d0e77de016661d22a6006b0901b6c6))
+* **values:** update hub authentication to use client ID and secret ([989c326](https://github.com/simone-rahm-uker/helm/commit/989c3260db28cdd97ed0f460acb6ee8077f817b7))
+* **values:** update image tag and pull policy ([f7ef056](https://github.com/simone-rahm-uker/helm/commit/f7ef0560d9fd0559149660dd1fb7026a7f0de27f))
+* **values:** update image tag to new-hub for testing ([de18eb6](https://github.com/simone-rahm-uker/helm/commit/de18eb6aeadcc67a0a59447c15aa4e7fb322bd8e))
+* **vector:** parse springboot 3.5+ logs properly ([2dea308](https://github.com/simone-rahm-uker/helm/commit/2dea30885ec9647524dac7bf6b2567230c971c92))
+
+
+### Performance Improvements
+
+* **flame-node:** simplify seaweed inetgration ([717652c](https://github.com/simone-rahm-uker/helm/commit/717652c016f53e050b5d7ae5ae17ee87b9ec099b))
+* **flame-node:** simplify seaweed inetgration ([ede43da](https://github.com/simone-rahm-uker/helm/commit/ede43dadeba8b8abe232d88f3919af72040a15b9))
+* **node:** change podorc image pullPolicy to IfNotPresent ([f8203ed](https://github.com/simone-rahm-uker/helm/commit/f8203ed5b8760b3a841f8ed23924e364e7287f5c))
+* **node:** have hub adapter wait for keycloak init ([f35f109](https://github.com/simone-rahm-uker/helm/commit/f35f1094d8899b651d5b1cf29216edc0d21e8365))
+* **node:** optimize ui and HA probes ([c8ef560](https://github.com/simone-rahm-uker/helm/commit/c8ef5600db1775a2cab6e450ae998a8bdff7845e))
+* **node:** remove mogodb logs from victorialogs ([2916202](https://github.com/simone-rahm-uker/helm/commit/29162021fdb31b6687a1fa69861ca517555587bc))
+* **node:** set internal KC to prod ([eb9df33](https://github.com/simone-rahm-uker/helm/commit/eb9df3341a51fa250dd2fd6cdc3de8ba37c5aa66))
+* **node:** set wait-for-keycloak initcontainer to use kc health ep ([219ee42](https://github.com/simone-rahm-uker/helm/commit/219ee42e08052d674e4201868ad1b4114015fd64))
+
+
+### Reverts
+
+* **mb:** add proxy whitelist back ([12937cd](https://github.com/simone-rahm-uker/helm/commit/12937cd5ce607a4754168f7437a6c12d43bc9e6d))
+* **node:** add offline back to values ([04b4c1b](https://github.com/simone-rahm-uker/helm/commit/04b4c1bd05303008a8ee0f5ba58720e402c5b570))
+* **node:** revert helpers ([fa8a5ee](https://github.com/simone-rahm-uker/helm/commit/fa8a5ee08868201feaa2532295d1d75bd3f82139))
+* **node:** revert node UI env vars ([0e282b4](https://github.com/simone-rahm-uker/helm/commit/0e282b4e0dd3fccb0fa36094299cf5dacfcb2b58))
+* **seaweedfs:** remove security context for filer since no create bucket ([45e7998](https://github.com/simone-rahm-uker/helm/commit/45e799867eb824a8b3642b3c4e9d4bd273a80a94))
+
+
+### Miscellaneous Chores
+
+* prepare 1.0.0 ([db4a32c](https://github.com/simone-rahm-uker/helm/commit/db4a32c7cb430bed91fa2fa8011274933e997014))
+
 ## [1.7.0](https://github.com/PrivateAIM/helm/compare/flame-node-1.6.1...flame-node-1.7.0) (2026-12-17)
 
 

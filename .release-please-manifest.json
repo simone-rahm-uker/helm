@@ -1,5 +1,5 @@
 {
-  ".": "1.7.0",
-  "charts/flame-hub": "1.7.0",
-  "charts/flame-node": "1.7.0"
+  ".": "1.0.0",
+  "charts/flame-hub": "1.0.0",
+  "charts/flame-node": "1.0.0"
 }
