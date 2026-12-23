@@ -36,10 +36,12 @@ dependencies:
     repository: https://groundhog2k.github.io/helm-charts
     version: 1.5.8
     alias: postgresql
+    condition: postgresql.enabled
   - name: postgres
     repository: https://groundhog2k.github.io/helm-charts
     version: 1.5.8
     alias: kong-postgresql
+    condition: kong-postgresql.enabled
   - name: seaweedfs
     version: 4.37.0
     repository: https://seaweedfs.github.io/seaweedfs/helm

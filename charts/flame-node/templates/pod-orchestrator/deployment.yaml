@@ -51,7 +51,7 @@ spec:
             {{- toYaml .Values.podOrchestrator.waitForPostgres.securityContext | nindent 12 }}
           image: {{ include "flame-node.image" (list $ (printf "%s:%v" .Values.podOrchestrator.waitForPostgres.image.repository (.Values.podOrchestrator.waitForPostgres.image.tag | default "latest"))) | quote }}
           imagePullPolicy: {{ .Values.podOrchestrator.waitForPostgres.image.pullPolicy }}
-          command: ['sh', '-c', "until nc -vz {{ include "postgresql.endpoint" . }}.{{ .Release.Namespace }}.svc {{ .Values.postgresql.service.port }}; do echo waiting for postgres; sleep 2; done"]
+          command: ['sh', '-c', "until nc -vz {{ include "postgresql.endpoint" . }}{{ if not (include "postgresql.external" .) }}.{{ .Release.Namespace }}.svc{{ end }} {{ .Values.postgresql.service.port | default 5432 }}; do echo waiting for postgres; sleep 2; done"]
           {{- with .Values.podOrchestrator.waitForPostgres.env }}
           env:
             {{- toYaml . | nindent 12 }}

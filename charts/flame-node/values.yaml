@@ -177,6 +177,7 @@ kong:
 # Kong chart only waits for db if its own postgres is enabled.
 # The FLAME Node uses a separate postgres, so we need a wait-for-postgres init container to ensure the database is ready before starting Kong.
 # Otherwise Kong migrations will fail and the pod will crashloop.
+# When using an external PostgreSQL instance, the hostname in the command must be updated accordingly.
   deployment:
     initContainers:
       - name: wait-for-kong-postgresql
@@ -957,6 +958,10 @@ dataStore:
 
 ## Used by the node components for storing information on the analysis pods and logging events
 postgresql:
+  ## @param postgresql.enabled Enable or disable the PostgreSQL Helm dependency.
+  ## Set to false when using an existing external PostgreSQL instance.
+  enabled: true
+
   nameOverride:
   fullnameOverride:
 
@@ -1036,8 +1041,25 @@ postgresql:
 
     ## the storage class name
     className:
+  
+  ## External PostgreSQL configuration.
+  ## Only used when postgresql.enabled is set to false.
+  ## Internal PostgreSQL settings (e.g. auth, settings, userDatabase,
+  ## storage and service) are ignored when using an external instance.
+  ## The external PostgreSQL instance must be reachable on port 5432.
+  external:
+    enabled: false
+    ## @param postgresql.external.host Hostname of the external PostgreSQL instance.
+    host: ""
+    ## @param postgresql.external.existingSecret Name of an existing Kubernetes Secret containing the external PostgreSQL credentials.
+    ## The Secret must contain the keys DB_USER, DB_PASSWORD and DB_DATABASE.
+    existingSecret: ""
 
 kong-postgresql:
+  ## @param kong-postgresql.enabled Enable or disable the Kong PostgreSQL Helm dependency.
+  ## Set to false when using an existing external PostgreSQL instance.
+  enabled: true
+
   nameOverride:
   fullnameOverride: flame-node-kong-postgresql
 

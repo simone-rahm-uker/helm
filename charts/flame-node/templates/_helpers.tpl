@@ -126,14 +126,27 @@ Return the secret containing the hub robot secret
 {{- end -}}
 
 {{/*
+Return whether the user database uses an external PostgreSQL instance
+*/}}
+{{- define "postgresql.external" -}}
+{{- if .Values.postgresql.external.host -}}
+true
+{{- end -}}
+{{- end -}}
+
+{{/*
 Return the secret containing the postgres user database secrets
 */}}
 {{- define "postgresql.user.secretName" -}}
-{{- $secretName := .Values.postgresql.userDatabase.existingSecret -}}
-{{- if $secretName -}}
-    {{- printf "%s" (tpl $secretName $) -}}
+{{- if include "postgresql.external" . -}}
+    {{- required "postgresql.external.existingSecret is required" .Values.postgresql.external.existingSecret -}}
 {{- else -}}
-    {{- print "postgres-credentials-secret" -}}
+    {{- $secretName := .Values.postgresql.userDatabase.existingSecret -}}
+    {{- if $secretName -}}
+        {{- printf "%s" (tpl $secretName $) -}}
+    {{- else -}}
+        {{- print "postgres-credentials-secret" -}}
+    {{- end -}}
 {{- end -}}
 {{- end -}}
 
@@ -149,8 +162,13 @@ Return the secret containing the postgres admin credentials
 {{- end -}}
 {{- end -}}
 
+{{/*
+Return the postgres endpoint
+*/}}
 {{- define "postgresql.endpoint" -}}
-{{- if .Values.postgresql.fullnameOverride -}}
+{{- if include "postgresql.external" . -}}
+    {{- required "postgresql.external.host is required" .Values.postgresql.external.host -}}
+{{- else if .Values.postgresql.fullnameOverride -}}
     {{- print .Values.postgresql.fullnameOverride -}}
 {{- else if .Values.postgresql.nameOverride -}}
     {{- printf "%s-%s" .Release.Name .Values.postgresql.nameOverride -}}
